@@ -5,8 +5,7 @@ on: # rebuild any PRs and main branch changes
     branches:
       - master
       - 'releases/*'
-  schedule:
-    - cron: '0 9 * * *'
+  workflow_dispatch:
 
 jobs:
   unit: # make sure build/ci work properly
